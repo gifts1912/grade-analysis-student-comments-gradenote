@@ -1,0 +1,46 @@
+{
+  "name": "gradenote-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "gradenote",
+      "source": "./packages/claude-plugin",
+      "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "productivity",
+      "homepage": "https://zhiyuanv.com/gradenote.html",
+      "repository": "https://github.com/zhiyuanvision-lang/grade-analysis-student-comments-gradenote",
+      "keywords": [
+        "成绩分析",
+        "学生评语",
+        "评语生成",
+        "期末评语",
+        "成绩统计",
+        "班主任",
+        "分数段",
+        "grade analysis",
+        "student comments",
+        "grade",
+        "grades",
+        "gradebook",
+        "report card",
+        "score analysis",
+        "teacher",
+        "excel",
+        "class report",
+        "deepseek",
+        "gradenote",
+        "一分三率"
+      ]
+    }
+  ]
+}

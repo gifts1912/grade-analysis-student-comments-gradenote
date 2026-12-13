@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gradenoteBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="gradenoteCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#gradenoteBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <rect x="44" y="52" width="128" height="120" rx="12" fill="url(#gradenoteCard)"/>
+  <rect x="62" y="128" width="18" height="30" rx="4" fill="#38BDF8"/>
+  <rect x="88" y="106" width="18" height="52" rx="4" fill="#0EA5E9"/>
+  <rect x="114" y="86" width="18" height="72" rx="4" fill="#FBBF24"/>
+  <rect x="140" y="112" width="18" height="46" rx="4" fill="#38BDF8"/>
+  <path d="M150 140 h66 a12 12 0 0 1 12 12 v36 a12 12 0 0 1 -12 12 h-34 l-14 14 v-14 h-18 a12 12 0 0 1 -12 -12 v-36 a12 12 0 0 1 12 -12z" fill="#FFFFFF"/>
+  <rect x="160" y="156" width="52" height="7" rx="3.5" fill="#0E7490"/>
+  <rect x="160" y="172" width="31" height="7" rx="3.5" fill="#0E7490"/>
+</svg>
