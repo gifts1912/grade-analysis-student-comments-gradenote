@@ -1,28 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zhiyuanvision-lang/gradenote-grade",
+  "name": "com.zhiyuanv/gradenote",
   "title": "Grade Analysis & Student Comments · GradeNote",
   "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score.",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/gradenote.html",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/grade-analysis-student-comments-gradenote/main/assets/icon.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
+      "src": "https://www.zhiyuanv.com/assets/icons/gradenote.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "repository": {
-    "url": "https://github.com/zhiyuanvision-lang/grade-analysis-student-comments-gradenote",
-    "source": "github"
+    "url": "https://gitlab.com/zhiyuanv/GradeNote",
+    "source": "gitlab"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "grade-analysis-student-comments-gradenote-mcp",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
