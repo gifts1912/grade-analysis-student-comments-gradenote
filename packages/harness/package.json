@@ -1,0 +1,70 @@
+{
+  "name": "dsh-grade-analysis-student-comments-gradenote",
+  "version": "0.1.4",
+  "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.",
+  "homepage": "https://zhiyuanv.com/gradenote.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "成绩分析",
+    "学生评语",
+    "评语生成",
+    "期末评语",
+    "成绩统计",
+    "班主任",
+    "分数段",
+    "grade analysis",
+    "student comments",
+    "grade",
+    "grades",
+    "gradebook",
+    "report card",
+    "score analysis",
+    "teacher",
+    "excel",
+    "class report",
+    "deepseek",
+    "mcp",
+    "gradenote",
+    "一分三率",
+    "成绩单"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
