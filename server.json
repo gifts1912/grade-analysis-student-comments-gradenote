@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/gradenote",
   "title": "Grade Analysis & Student Comments · GradeNote",
   "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "websiteUrl": "https://zhiyuanv.com/gradenote.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/GradeNote",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/grade-analysis-student-comments-gradenote",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "grade-analysis-student-comments-gradenote-mcp",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "transport": {
         "type": "stdio"
       },
