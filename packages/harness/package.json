@@ -1,6 +1,6 @@
 {
   "name": "dsh-grade-analysis-student-comments-gradenote",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.",
   "homepage": "https://zhiyuanv.com/gradenote.html",
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",

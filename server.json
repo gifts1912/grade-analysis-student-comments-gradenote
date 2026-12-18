@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/gradenote",
   "title": "Grade Analysis & Student Comments · GradeNote",
-  "description": "Grade analysis and student comments: import a class score sheet, get averages, pass rates, score.",
-  "version": "0.1.4",
+  "description": "Grade analysis and student comments: import a class score sheet, get averages and pass rates.",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/gradenote.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "grade-analysis-student-comments-gradenote-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },
