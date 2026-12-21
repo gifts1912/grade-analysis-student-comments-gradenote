@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/gradenote",
   "title": "Grade Analysis & Student Comments · GradeNote",
   "description": "Grade analysis and student comments: import a class score sheet, get averages and pass rates.",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "websiteUrl": "https://zhiyuanv.com/gradenote.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "grade-analysis-student-comments-gradenote-mcp",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "transport": {
         "type": "stdio"
       },

@@ -2,24 +2,44 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Old `.xls` files open directly, including the web-page tables that many school systems export with an `.xls` name. CSV files in UTF-16 work too.
+- Many more sheet layouts are understood: headers three levels deep, two lists side by side, students in columns, one sheet per class, a row of full marks, and one row per student and course.
+- When one sheet holds several classes, GradeNote says so and lets you look at a single class.
+- Columns that are not exam scores (ranks, converted grades, usual-work marks, ages, spare columns) are no longer counted as subjects, and the result says which columns were skipped.
+- Absent, deferred or not-taken papers no longer drag down the total: a student who missed one subject is left out of the average total, and electives use the subjects each student really took.
+- New per subject: difficulty and discrimination (for classes of 10 or more), and a table with every student's level.
+- A score exactly on a cut-off (55 of 100 with a 55% pass line) is no longer counted as below it.
+- Which exam came first is now read from names, titles, school years and dates instead of column order. A "last total" (上次总分) column after this exam's subjects used to turn improved into declined, and comments followed it. The result names the two exams compared; when the order cannot be told, no progress is given and you can set it in the panel, with `exam_order` or with `--exam-order`.
+- Levels and strong or weak subjects always come from an exam with subject scores, not from a column that only has a total.
+- A note about another student with the same name ("same name as No. 2") no longer points at the student's own code.
+- Privacy: keywords such as "sits with Ming", a WeChat ID, an address, a student number, a score or a rank are now masked before anything reaches your model; before this version some of these got through.
+- Comment checks now also catch placeholders such as XX, stock sentences already used for three students, real names of classmates, and calling a weak subject a strength.
+- English score sheets get English cards, comments, files and messages, and the sample class is English in an English interface.
+- The panel shows errors next to the button, disables buttons while it works, warns when full marks are typed wrong, and is readable in dark mode.
+- Pass rates such as 28 of 29 are rounded correctly (96.6%, not 96.5%), and the workbook shows means with two decimals like the panel.
+- An empty file, or a picture or PDF renamed to `.xls`, is named for what it is.
+- Saved sessions, which hold names and scores, can only be read by your own user account.
+- In a narrow panel, wide tables scroll with the first column fixed, and long comments are shown in full.
+- Word files no longer contain style settings in an order the format does not allow.
+
 ## 0.1.9 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.8 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.7 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.6 (2026-12-17)
 
