@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-22)
+
+- Free without counting uses: class statistics and the analysis workbook are unlimited, and comments are free for 5 students of every score sheet, including their export. Pro writes and exports comments for the whole class. Comments already accepted are kept.
+- The upgrade window says what is free and what the step needs.
+- The payment window can switch between WeChat Pay and a bank card.
+
 ## 0.1.10 (2026-12-21)
 
 - On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
