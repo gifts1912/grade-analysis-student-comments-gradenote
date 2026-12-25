@@ -11,3 +11,5 @@ Class grade analysis and end-of-term comments inside DeepSeek Harness:
 The sheet is read and analyzed on your computer; only the fact cards go to your model, never names, scores or ranks. Results are a reference; review the comments before use.
 
 https://zhiyuanv.com/gradenote.html
+
+To open it without a file, click “+” in the right sidebar and pick the **GradeNote** card.
