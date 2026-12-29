@@ -2,6 +2,8 @@
 
 Grade analysis and student comments: import a class score sheet, get averages, pass rates, score bands and progress, and draft an end-of-term comment for each student from your keywords. Stats stay local; your model never sees names.
 
+![GradeNote Live UI Demo](https://www.zhiyuanv.com/gifs/demo-gradenote-en.gif)
+
 ## Features
 
 - Compute averages, excellent, good, pass and low-score rates, score bands and spread per subject
@@ -13,6 +15,8 @@ Grade analysis and student comments: import a class score sheet, get averages, p
 # 成绩分析与学生评语生成 · GradeNote
 
 班主任期末两件事：把成绩表变成一份能看的分析，给每个学生写一段不重样的评语。GradeNote 在本机算统计，评语由你正在用的模型照“事实卡”起草，GradeNote 逐条核对后写成 Word / Excel。统计和评语都仅供参考，需老师复核。
+
+![成绩评语·GradeNote 真实界面演示](https://www.zhiyuanv.com/gifs/demo-gradenote-zh.gif)
 
 ## 能做什么
 
