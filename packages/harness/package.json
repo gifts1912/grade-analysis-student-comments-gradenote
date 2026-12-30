@@ -1,6 +1,6 @@
 {
   "name": "dsh-grade-analysis-student-comments-gradenote",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "Grade analysis, teacher gradebook and student comments: import class Excel/CSV scores to compute averages, pass rates, bands and progress locally, and draft report card comments without sending student names to AI.",
   "homepage": "https://zhiyuanv.com/gradenote.html",
   "repository": {
